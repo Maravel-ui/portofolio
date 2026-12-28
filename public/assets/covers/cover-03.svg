@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="WINDOWS SPEED FIX">
-  <rect width="1080" height="1920" fill="#FF2A85"/>
+  <rect width="1080" height="1920" fill="#FF9E3D"/>
   <rect x="0" y="1180" width="1080" height="740" fill="#14161D"/>
   <rect x="90" y="250" width="290" height="84" rx="10" fill="#14161D"/>
   <text x="130" y="307" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="40" fill="#fff" letter-spacing="2">WINDOWS</text>
-  <text x="90" y="510" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="98" fill="#fff">WINDOWS</text>
+  <text x="90" y="510" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="98" fill="#14161D">WINDOWS</text>
   <text x="90" y="650" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="98" fill="#14161D">SPEED FIX</text>
-  <g transform="translate(540 1130) rotate(-3)"><rect x="-300" y="-250" width="600" height="420" rx="20" fill="#0C0D12"/><rect x="-250" y="-200" width="240" height="150" fill="#3A3F52"/><rect x="10" y="-200" width="240" height="150" fill="#3A3F52"/><rect x="-250" y="-30" width="240" height="150" fill="#3A3F52"/><rect x="10" y="-30" width="240" height="150" fill="#FF2A85"/><path d="M-160 260 L-40 180 L60 230 L200 120" stroke="#FF2A85" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g transform="translate(540 1130) rotate(-3)"><rect x="-300" y="-250" width="600" height="420" rx="20" fill="#0C0D12"/><rect x="-250" y="-200" width="240" height="150" fill="#3A3F52"/><rect x="10" y="-200" width="240" height="150" fill="#3A3F52"/><rect x="-250" y="-30" width="240" height="150" fill="#3A3F52"/><rect x="10" y="-30" width="240" height="150" fill="#FF9E3D"/><path d="M-160 260 L-40 180 L60 230 L200 120" stroke="#FF9E3D" stroke-width="22" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
   <text x="90" y="1760" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="46" fill="#EEEDF2" opacity=".75">@pacepills</text>
 </svg>

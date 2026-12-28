@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="LAPTOP DYING FAST?">
   <rect width="1080" height="1920" fill="#7B2CBF"/>
   <rect x="0" y="1180" width="1080" height="740" fill="#14161D"/>
-  <rect x="90" y="250" width="290" height="84" rx="10" fill="#FF2A85"/>
-  <text x="130" y="307" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="40" fill="#fff" letter-spacing="2">BATTERY</text>
+  <rect x="90" y="250" width="290" height="84" rx="10" fill="#FF9E3D"/>
+  <text x="130" y="307" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="40" fill="#14161D" letter-spacing="2">BATTERY</text>
   <text x="90" y="510" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="98" fill="#fff">LAPTOP</text>
   <text x="90" y="650" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="98" fill="#14161D">DYING FAST?</text>
-  <g transform="translate(540 1140) rotate(-6)"><rect x="-330" y="-230" width="660" height="420" rx="26" fill="#0C0D12"/><rect x="-296" y="-196" width="592" height="352" rx="10" fill="#2B2F3B"/><rect x="-220" y="-40" width="300" height="110" rx="14" fill="none" stroke="#FF2A85" stroke-width="14"/><rect x="80" y="-10" width="22" height="50" rx="5" fill="#FF2A85"/><rect x="-204" y="-24" width="70" height="78" rx="6" fill="#FF2A85"/><rect x="-400" y="190" width="800" height="40" rx="20" fill="#3A3F52"/></g>
+  <g transform="translate(540 1140) rotate(-6)"><rect x="-330" y="-230" width="660" height="420" rx="26" fill="#0C0D12"/><rect x="-296" y="-196" width="592" height="352" rx="10" fill="#2B2F3B"/><rect x="-220" y="-40" width="300" height="110" rx="14" fill="none" stroke="#FF9E3D" stroke-width="14"/><rect x="80" y="-10" width="22" height="50" rx="5" fill="#FF9E3D"/><rect x="-204" y="-24" width="70" height="78" rx="6" fill="#FF9E3D"/><rect x="-400" y="190" width="800" height="40" rx="20" fill="#3A3F52"/></g>
   <text x="90" y="1760" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="46" fill="#EEEDF2" opacity=".75">@pacepills</text>
 </svg>

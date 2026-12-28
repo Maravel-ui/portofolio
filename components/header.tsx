@@ -13,7 +13,7 @@ const right = [
 ]
 
 /* Name centred, links balanced either side. Slides away while reading down,
-   returns on the way up. A magenta playhead along the top tracks the page. */
+   returns on the way up. A spark playhead along the top tracks the page. */
 export default function Header() {
   const { scrollY, scrollYProgress } = useScroll()
   const [hidden, setHidden] = useState(false)
@@ -39,7 +39,7 @@ export default function Header() {
           ))}
         </div>
         <a href="#top" rel="home" className="col-start-1 flex items-center gap-2.5 justify-self-start font-display text-[17px] font-extrabold md:col-start-2 md:justify-self-center">
-          <img src="/assets/logo.svg" alt="" width={30} height={30} />
+          <img src="/assets/logo-mark.png" alt="" width={32} height={32} />
           Pace Pills
         </a>
         <div className="col-start-3 flex justify-end gap-8">
@@ -48,7 +48,7 @@ export default function Header() {
           ))}
         </div>
       </nav>
-      <motion.div className="absolute inset-x-0 bottom-[-1px] h-[2px] origin-left bg-magenta" style={{ scaleX: bar }} />
+      <motion.div className="absolute inset-x-0 bottom-[-1px] h-[2px] origin-left bg-spark" style={{ scaleX: bar }} />
     </motion.header>
   )
 }

@@ -5,15 +5,15 @@
 @layer base {
   html { -webkit-text-size-adjust: 100%; }
   body { @apply bg-ink font-sans text-paper antialiased; }
-  ::selection { background: #FF2A85; color: #fff; }
+  ::selection { background: #FF9E3D; color: #14161D; }
   a, button, input { -webkit-tap-highlight-color: transparent; }
-  :focus-visible { outline: 2px solid #FF2A85; outline-offset: 3px; border-radius: 4px; }
+  :focus-visible { outline: 2px solid #FF9E3D; outline-offset: 3px; border-radius: 4px; }
 }
 
 @layer components {
   .wrap { @apply mx-auto w-full max-w-page px-5 sm:px-8; }
   .btn { @apply inline-flex items-center justify-center rounded-full px-6 py-3.5 font-display text-[15px] font-bold transition-[transform,background-color,color] duration-300 ease-out active:scale-[.97]; }
-  .btn-hot { @apply bg-magenta text-white hover:bg-[#ff4b98]; }
+  .btn-hot { @apply bg-spark text-ink hover:bg-sparkhi; }
   .btn-line { @apply border border-line text-paper hover:border-paper; }
 }
 

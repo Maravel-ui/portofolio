@@ -12,7 +12,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: site.title,
   description: site.description,
-  icons: { icon: "/assets/logo.svg" },
   openGraph: { title: site.title, description: site.description, type: "website", siteName: site.name },
 }
 

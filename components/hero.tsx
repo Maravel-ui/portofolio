@@ -46,7 +46,7 @@ export default function Hero() {
             <div className="relative h-full w-full overflow-hidden rounded-[clamp(8px,1.4vw,18px)] border border-line">
               <Scene className="h-full w-full" />
               <motion.div
-                className="absolute inset-y-0 rounded-[6px] border-2 border-magenta shadow-[0_0_0_9999px_rgba(10,11,15,.58)]"
+                className="absolute inset-y-0 rounded-[6px] border-2 border-spark shadow-[0_0_0_9999px_rgba(10,11,15,.58)]"
                 style={{ width: pct(CROP_W) }}
                 initial={false}
                 animate={{ left: pct(x) }}
@@ -106,7 +106,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.5, ease }}
           >
             <p className="max-w-read text-[17px] leading-relaxed text-mute md:text-lg">
-              I&apos;m Victor. I run Pace Pills, a bite-sized tech tips channel, and I turn podcast and classroom recordings into vertical clips that hold attention.
+              I&apos;m Victor. I run Pace Pills, a bite-sized tech tips channel, and I edit high-retention YouTube Shorts, Reels and TikToks for creators, founders and brands who want every second to hold attention.
             </p>
             <div className="mt-7 flex flex-wrap items-center gap-3">
               <a href="#contact" className="btn btn-hot">Work with me</a>

@@ -1,7 +1,7 @@
 import type { Config } from "tailwindcss"
 
 /*
-  Pace Pills tokens. Flat colour only: charcoal ground, one magenta for
+  Pace Pills tokens. Flat colour only: charcoal ground, one spark for
   anything that moves or can be pressed, purple kept for a single full-bleed
   surface, and a pale lilac for the one light section.
 */
@@ -15,7 +15,8 @@ const config: Config = {
         line: "#2B2F3B",
         paper: "#EEEDF2",
         mute: "#9DA1AE",
-        magenta: "#FF2A85",
+        spark: "#FF9E3D",
+        sparkhi: "#FFB466",
         purple: "#7B2CBF",
         lilac: "#EFE9F6",
         plum: "#2A1840",

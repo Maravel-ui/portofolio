@@ -19,8 +19,8 @@ export default function Anchors() {
   const { scrollYProgress: p } = useScroll({ target: ref, offset: ["start start", "end end"] })
   const [raw, setT] = useState(0)
   const t = still ? 20 : raw
-  useMotionValueEvent(p, "change", (v) => !still && setT(Math.min(LEN, Math.max(0, ((v - 0.05) / 0.85) * LEN))))
-  const head = useTransform(p, [0.05, 0.9], ["0%", "100%"])
+  useMotionValueEvent(p, "change", (v) => !still && setT(Math.min(LEN, Math.max(0, ((v - 0.04) / 0.72) * LEN))))
+  const head = useTransform(p, [0.04, 0.76], ["0%", "100%"])
   const active = [...anchors].reverse().find((a) => t >= a.at) ?? anchors[0]
 
   return (
@@ -38,14 +38,14 @@ export default function Anchors() {
 
               <div className="relative mt-8 h-14">
                 <div className="absolute inset-x-0 top-1/2 h-[3px] -translate-y-1/2 rounded bg-line" />
-                <motion.div className="absolute left-0 top-1/2 h-[3px] -translate-y-1/2 rounded bg-magenta" style={{ width: still ? "66%" : head }} />
+                <motion.div className="absolute left-0 top-1/2 h-[3px] -translate-y-1/2 rounded bg-spark" style={{ width: still ? "66%" : head }} />
                 {anchors.map((a) => {
                   const on = t >= a.at
                   return (
                     <div key={a.at} className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2" style={{ left: `${(a.at / LEN) * 100}%` }}>
                       <motion.span
                         className="block h-5 w-5 rounded-full border-[3px]"
-                        animate={{ backgroundColor: on ? "#FF2A85" : "#14161D", borderColor: on ? "#FF2A85" : "#2B2F3B", scale: active.at === a.at ? 1.25 : 1 }}
+                        animate={{ backgroundColor: on ? "#FF9E3D" : "#14161D", borderColor: on ? "#FF9E3D" : "#2B2F3B", scale: active.at === a.at ? 1.25 : 1 }}
                         transition={{ duration: 0.3 }}
                       />
                       <span className={`absolute top-8 whitespace-nowrap ${a.at === 0 ? "left-0" : "left-1/2 -translate-x-1/2"} font-display text-sm font-bold transition-colors ${on ? "text-paper" : "text-mute/60"}`}>
@@ -58,12 +58,10 @@ export default function Anchors() {
               </div>
 
               <div className="mt-16 min-h-[7.5rem] max-w-[46ch]">
-                <AnimatePresence mode="wait">
-                  <motion.div key={active.at} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -8 }} transition={{ duration: 0.35 }}>
-                    <p className="font-display text-mid font-bold">{active.name}</p>
-                    <p className="mt-2 text-[17px] leading-relaxed text-mute">{active.why}</p>
-                  </motion.div>
-                </AnimatePresence>
+                <motion.div key={active.at} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.35 }}>
+                  <p className="font-display text-mid font-bold">{active.name}</p>
+                  <p className="mt-2 text-[17px] leading-relaxed text-mute">{active.why}</p>
+                </motion.div>
               </div>
             </div>
 
@@ -72,15 +70,15 @@ export default function Anchors() {
                 <div className="absolute inset-x-[10%] top-[30%] h-[26%] rounded-md border-[6px] border-[#2B2F3B] bg-[#1F2230]">
                   <div className="m-[8%] h-[14%] w-1/2 rounded bg-[#3A3F52]" />
                   <div className="mx-[8%] h-[14%] w-3/4 rounded bg-[#3A3F52]" />
-                  <div className="m-[8%] h-[14%] w-1/3 rounded bg-magenta" />
+                  <div className="m-[8%] h-[14%] w-1/3 rounded bg-spark" />
                 </div>
                 <div className="absolute inset-x-[4%] top-[56%] h-[3%] rounded-b bg-[#2B2F3B]" />
-                <AnimatePresence mode="wait">
+                <AnimatePresence>
                   <motion.p
                     key={active.at}
                     initial={{ opacity: 0, scale: 0.9 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    exit={{ opacity: 0 }}
+                    exit={{ opacity: 0, transition: { duration: 0.12 } }}
                     transition={{ duration: 0.3 }}
                     className="absolute inset-x-[8%] top-[66%] text-center font-display text-[17px] font-extrabold leading-tight text-white"
                   >

@@ -30,8 +30,8 @@ export default function Scene({
         <rect x="1370" y="90" width="150" height="260" rx="6" />
       </g>
       {/* on-air sign: the only thing a centre crop finds */}
-      <rect x="680" y="170" width="200" height="74" rx="10" fill="#14161D" stroke="#FF2A85" strokeWidth="4" />
-      <text x="780" y="220" textAnchor="middle" fontFamily="Arial Black, Arial, sans-serif" fontWeight="900" fontSize="32" fill="#FF2A85" letterSpacing="2">
+      <rect x="680" y="170" width="200" height="74" rx="10" fill="#14161D" stroke="#FF9E3D" strokeWidth="4" />
+      <text x="780" y="220" textAnchor="middle" fontFamily="Arial Black, Arial, sans-serif" fontWeight="900" fontSize="32" fill="#FF9E3D" letterSpacing="2">
         ON AIR
       </text>
       {/* shelf with plant */}
@@ -57,9 +57,9 @@ export default function Scene({
       <rect x="1125" y="590" width="50" height="80" fill="#C48A66" />
       <circle cx="1150" cy="545" r="82" fill="#C48A66" />
       <path d="M1066 560 C1052 470 1100 438 1150 438 C1210 438 1250 475 1236 560 C1228 520 1206 498 1150 496 C1100 498 1074 520 1066 560Z" fill="#4A2C1C" />
-      <path d="M1062 545 C1062 470 1100 440 1150 440 C1200 440 1238 470 1238 545" stroke="#FF2A85" strokeWidth="14" fill="none" />
-      <rect x="1050" y="525" width="26" height="50" rx="10" fill="#FF2A85" />
-      <rect x="1224" y="525" width="26" height="50" rx="10" fill="#FF2A85" />
+      <path d="M1062 545 C1062 470 1100 440 1150 440 C1200 440 1238 470 1238 545" stroke="#FF9E3D" strokeWidth="14" fill="none" />
+      <rect x="1050" y="525" width="26" height="50" rx="10" fill="#FF9E3D" />
+      <rect x="1224" y="525" width="26" height="50" rx="10" fill="#FF9E3D" />
       {/* guest mic + boom */}
       <path d="M1000 120 L900 360 L990 560" stroke="#3A3F52" strokeWidth="10" fill="none" strokeLinejoin="round" />
       <rect x="996" y="540" width="44" height="88" rx="20" fill="#0E0F14" transform="rotate(20 1018 584)" />

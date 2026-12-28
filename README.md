@@ -18,21 +18,20 @@ Open http://localhost:3000.
 | What | File |
 | --- | --- |
 | All text, contact links, covers list, services | `content/site.ts` |
-| Logo (also the favicon) | `public/assets/logo.svg` |
+| Logo | `public/assets/logo.png`, `public/assets/logo-mark.png` (header) |
+| Favicon | `app/icon.png`, `app/apple-icon.png` |
 | 9:16 cover images | `public/assets/covers/` |
 | Sections | `components/` (one file per section, assembled in `app/page.tsx`) |
 | Colours and type sizes | `tailwind.config.ts` |
 
 ## Before going live
 
-- **Contact details:** in `content/site.ts`, replace the placeholder WhatsApp number and email, and confirm the Facebook and X links (marked `TODO`).
 - **Covers:** the five covers in `public/assets/covers/` are placeholder designs. Drop in real thumbnails (PNG, JPG or WebP all work) and update the `covers` list in `content/site.ts`.
-- **Logo:** replace `public/assets/logo.svg` with the real Pace Pills logo if it differs.
 
 ## Deploy on Vercel
 
 1. In Vercel, choose **Add New → Project** and import this repository.
-2. Vercel detects Next.js automatically. Keep the default settings and click **Deploy**.
+2. `vercel.json` pins the framework to Next.js. In **Settings → Build and Deployment**, make sure **Framework Preset** is **Next.js** and no Output Directory override is set, then click **Deploy**.
 3. Every push to `main` redeploys.
 
 ## Design skill

@@ -42,7 +42,7 @@ export default function Reframe() {
           <div className="relative aspect-video w-full overflow-hidden rounded-[clamp(10px,1.4vw,20px)] border border-line">
             <Scene className="h-full w-full" />
             <motion.div
-              className="absolute inset-y-0 rounded-[6px] border-2 border-magenta [container-type:inline-size]"
+              className="absolute inset-y-0 rounded-[6px] border-2 border-spark [container-type:inline-size]"
               style={still ? { left: `${(CROP_GUEST_X / SCENE_W) * 100}%`, width: `${(CROP_W / SCENE_W) * 100}%`, boxShadow: "0 0 0 9999px rgba(10,11,15,.9)" } : { left: leftPct, width: `${(CROP_W / SCENE_W) * 100}%`, boxShadow: shadow }}
             >
               <motion.div style={{ opacity: still ? 1 : zones }} className="absolute inset-0"><SafeZones /></motion.div>
@@ -55,7 +55,7 @@ export default function Reframe() {
             <h2 className="font-display text-big font-extrabold">From wide to Short</h2>
             <ol className="mt-8 space-y-2">
               {steps.map((s, i) => (
-                <li key={s.t} className="relative border-l-2 py-3 pl-5 transition-colors duration-500" style={{ borderColor: i === step ? "#FF2A85" : "#2B2F3B" }}>
+                <li key={s.t} className="relative border-l-2 py-3 pl-5 transition-colors duration-500" style={{ borderColor: i === step ? "#FF9E3D" : "#2B2F3B" }}>
                   <p className={`font-display text-mid font-bold transition-colors duration-500 ${i === step ? "text-paper" : "text-mute/60"}`}>{s.t}</p>
                   <motion.p
                     initial={false}

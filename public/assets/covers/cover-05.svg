@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="CHROME EATING YOUR RAM">
   <rect width="1080" height="1920" fill="#7B2CBF"/>
   <rect x="0" y="1180" width="1080" height="740" fill="#14161D"/>
-  <rect x="90" y="250" width="290" height="84" rx="10" fill="#FF2A85"/>
-  <text x="130" y="307" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="40" fill="#fff" letter-spacing="2">BROWSER</text>
+  <rect x="90" y="250" width="290" height="84" rx="10" fill="#FF9E3D"/>
+  <text x="130" y="307" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="40" fill="#14161D" letter-spacing="2">BROWSER</text>
   <text x="90" y="510" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="98" fill="#fff">CHROME EATING</text>
   <text x="90" y="650" font-family="Montserrat, 'Arial Black', Arial, sans-serif" font-weight="800" font-size="98" fill="#14161D">YOUR RAM</text>
-  <g transform="translate(540 1150) rotate(-4)"><rect x="-340" y="-220" width="680" height="440" rx="22" fill="#0C0D12"/><rect x="-310" y="-190" width="160" height="50" rx="12" fill="#2B2F3B"/><rect x="-140" y="-190" width="160" height="50" rx="12" fill="#2B2F3B"/><rect x="30" y="-190" width="160" height="50" rx="12" fill="#2B2F3B"/><rect x="200" y="-190" width="110" height="50" rx="12" fill="#FF2A85"/><rect x="-310" y="-110" width="620" height="300" rx="12" fill="#2B2F3B"/><text x="0" y="90" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-weight="800" font-size="110" fill="#FF2A85">RAM 94%</text></g>
+  <g transform="translate(540 1150) rotate(-4)"><rect x="-340" y="-220" width="680" height="440" rx="22" fill="#0C0D12"/><rect x="-310" y="-190" width="160" height="50" rx="12" fill="#2B2F3B"/><rect x="-140" y="-190" width="160" height="50" rx="12" fill="#2B2F3B"/><rect x="30" y="-190" width="160" height="50" rx="12" fill="#2B2F3B"/><rect x="200" y="-190" width="110" height="50" rx="12" fill="#FF9E3D"/><rect x="-310" y="-110" width="620" height="300" rx="12" fill="#2B2F3B"/><text x="0" y="90" text-anchor="middle" font-family="Montserrat, Arial Black, sans-serif" font-weight="800" font-size="110" fill="#FF9E3D">RAM 94%</text></g>
   <text x="90" y="1760" font-family="Montserrat, Arial, sans-serif" font-weight="700" font-size="46" fill="#EEEDF2" opacity=".75">@pacepills</text>
 </svg>

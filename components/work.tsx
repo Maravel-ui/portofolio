@@ -20,13 +20,16 @@ export default function Work() {
     <section ref={ref} id="work" className="relative scroll-mt-16 overflow-x-clip py-24 md:py-36">
       <div className="wrap grid items-center gap-14 lg:grid-cols-[0.9fr_1.4fr] lg:gap-10">
         <div>
-          <Words text="Pace Pills" className="font-display text-big font-extrabold" />
+          <div className="flex items-center gap-5">
+            <img src="/assets/logo.png" alt="Pace Pills logo" width={96} height={96} className="h-[clamp(64px,8vw,96px)] w-auto" />
+            <Words text="Pace Pills" className="font-display text-big font-extrabold" />
+          </div>
           <Reveal delay={0.15}>
             <p className="mt-5 max-w-read text-lg leading-relaxed text-mute">
               My own channel. Quick tech and laptop tips, one fix or one shortcut per video, made to be understood in a few seconds.
             </p>
-            <p className="mt-6 text-[15px] text-paper">
-              On YouTube, Facebook and X as <span className="font-semibold text-magenta">@pacepills</span>
+            <p className="mt-6 text-[15px] leading-relaxed text-paper">
+              On YouTube as <span className="font-semibold text-spark">@pacepills</span>, on Facebook as Pace Pills, and on X as <span className="font-semibold text-spark">@nutritious_sup</span>.
             </p>
           </Reveal>
         </div>
